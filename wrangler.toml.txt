@@ -1,0 +1,15 @@
+# REIGN_OS v4.0 Cloudflare Workers + Static Assets + D1 設定ファイル
+name = "reign-os"
+main = "worker.js"
+compatibility_date = "2026-01-01"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
+# Cloudflareの画面でD1データベース「reign-os-db」を作成したら、
+# 下の database_id を自分のIDに書き換えてください（またはCloudflare画面のBindingsからDBを追加）
+[[d1_databases]]
+binding = "DB"
+database_name = "reign-os-db"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"

@@ -2967,7 +2967,6 @@
         if (json.hasData && json.data) {
           applyCloudDataToState(json.data);
           renderAll();
-      bootCloudSync();
           if (getEl('sheet-url-input')) getEl('sheet-url-input').value = state.syncUrl;
           updateSyncUI();
         }
@@ -7046,6 +7045,7 @@
       window.REIGN_OS = Object.freeze({ version: '4.0.0', state, DEPARTMENTS, calculatePayoutBreakdown, evaluateApplicant, renderAll, saveData, showToast });
     });
   })();
+    bootCloudSync();
   </script>
 </body>
 </html>

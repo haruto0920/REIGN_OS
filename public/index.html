@@ -3106,7 +3106,7 @@
       }
     }
 
-    async function bootCloudSync() {
+    window.bootCloudSync = async function() {
       if (location.protocol === 'file:') {
         applyRolePermissions();
         return;
